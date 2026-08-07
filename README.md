@@ -16,8 +16,8 @@ Higher Wood Density Lowers Feedstock Cost and Has Minimal Impact on Biomass Conv
 * Raphael Ployet
 
 ## Project description
-# This folder contains genomic analysis carried out for "Higher wood density lowers feedstock cost and has minimal impact on biomass conversion to biofuels" Ployet et al. 2025
-### scripts contains all the analysis scripts
-### data/ contains all the input and output files
-### plots/ has figures produced for the manuscript
+This folder contains genomic analysis carried out for "Higher wood density lowers feedstock cost and has minimal impact on biomass conversion to biofuels" Ployet et al. 2025
+* scripts contains all the analysis scripts
+* data/ contains all the input and output files
+* plots/ has figures produced for the manuscript
 
